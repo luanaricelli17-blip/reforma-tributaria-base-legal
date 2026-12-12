@@ -2,8 +2,8 @@
   "source_id": "rfb-marcos",
   "source_name": "Receita Federal — Marcos regulatórios",
   "official_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/",
-  "sha256": "0bf6537805f1e9fc4345804ae39ffdfd8b66971fb4e7fb273c53e2096ae9cd34",
-  "detected_at": "2026-11-13T06:24:30.178720+00:00",
+  "sha256": "43fb39344c0e0f17b9ea75211a6b320f0b67374f84595627c0cb9a44dddd319a",
+  "detected_at": "2026-12-12T12:23:00.671420+00:00",
   "state": "PENDENTE_REVISAO",
   "warning": "Mudança técnica na página não comprova mudança normativa ou vigência."
 }
