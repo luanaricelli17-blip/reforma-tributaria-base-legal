@@ -1,6 +1,8 @@
 {
   "status": "FALHAS",
   "items": [
+    "lc214: RemoteDisconnected: Remote end closed connection without response",
+    "cgibs-portal: URLError: <urlopen error timed out>",
     "confaz-portal: URLError: <urlopen error timed out>"
   ]
 }
