@@ -2,8 +2,8 @@
   "source_id": "cgibs-portal",
   "source_name": "CGIBS — Portal",
   "official_url": "https://www.cgibs.gov.br/",
-  "sha256": "9ec90216880a02cfdd34730ae6540c9f91f2b09553c5106d23a883203aeb5dec",
-  "detected_at": "2026-11-13T06:24:30.178720+00:00",
+  "sha256": "2c7e61dcc509f084a8c8ca2c281a98c4600244fbcb615b50084ea437770b49e5",
+  "detected_at": "2026-12-19T15:56:19.945027+00:00",
   "state": "PENDENTE_REVISAO",
   "warning": "Mudança técnica na página não comprova mudança normativa ou vigência."
 }
