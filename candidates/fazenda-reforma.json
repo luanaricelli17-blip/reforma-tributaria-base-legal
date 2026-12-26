@@ -2,8 +2,8 @@
   "source_id": "fazenda-reforma",
   "source_name": "Ministério da Fazenda — Reforma Tributária",
   "official_url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria",
-  "sha256": "f05859a088f42cfea4329e249a967c22e38c0b025fa23fb159d986b1fd1489a2",
-  "detected_at": "2026-11-13T06:24:30.178720+00:00",
+  "sha256": "9e1017be9c4f72739aeaf458a148e6e9adc939815feaa277b8cf2fca0e62becf",
+  "detected_at": "2026-12-26T16:52:43.156400+00:00",
   "state": "PENDENTE_REVISAO",
   "warning": "Mudança técnica na página não comprova mudança normativa ou vigência."
 }

@@ -2,8 +2,8 @@
   "source_id": "rfb-manuais",
   "source_name": "Receita Federal — Manuais RTC",
   "official_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
-  "sha256": "186f4b81edc883426f7753d6c78b39e16dbbc758348529b445da0f8fb273ff09",
-  "detected_at": "2026-11-13T06:24:30.178720+00:00",
+  "sha256": "00a40176b509d0897ad36a1b1ad0bd5357b9385c1dbbe1f0d707ae4527b1482d",
+  "detected_at": "2026-12-26T16:52:43.156400+00:00",
   "state": "PENDENTE_REVISAO",
   "warning": "Mudança técnica na página não comprova mudança normativa ou vigência."
 }
